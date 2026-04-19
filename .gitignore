@@ -1,0 +1,19 @@
+/.bundle/
+/.yardoc
+/_yardoc/
+/coverage/
+/doc/
+/pkg/
+/spec/reports/
+/tmp/
+/.cache/
+
+# rspec failure tracking
+.rspec_status
+.DS_Store
+Thumbs.db
+Gemfile.lock
+
+# crun.d
+.bundler
+.cmdsh
